@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; font-family: system-ui, sans-serif; --background:#0d0a14; --foreground:#ece6f5; --card:#1a1426; --card-foreground:#ece6f5; --muted:#241c33; --muted-foreground:#a497b8; --primary:#ffc94a; --primary-foreground:#1a1006; --secondary:#2a2140; --secondary-foreground:#e6dcf7; --accent:#8b5cff; --accent-foreground:#fff; --border:#3a2d52; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--background); color:var(--foreground); }
+canvas { image-rendering: pixelated; }
+
+html, body, #root { width: 100%; height: 100%; overflow: hidden; }
+.game-app { width: 100vw; height: 100vh; overflow: hidden; }
+.game-main { display:flex; flex-direction:column; gap:0; width:100%; height:100%; padding:0; overflow:hidden; }
+.game-stage { position:fixed; inset:0; z-index:5; width:100vw; height:100vh; min-height:0; aspect-ratio:auto; border:0; border-radius:0; touch-action:none; }
+.game-stage--playing { position:fixed; inset:0; z-index:5; width:100vw; height:100vh; border:0; border-radius:0; }
+.game-main--playing { padding:0; gap:0; }
+.game-main > .flex.justify-end { position:fixed; right:1rem; bottom:1rem; z-index:7; }
+@media (max-width: 700px) { .game-main { padding:.35rem; gap:.4rem; } }
